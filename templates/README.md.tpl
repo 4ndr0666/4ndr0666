@@ -20,7 +20,7 @@
 |---|---|---|
 | **[4NDR0MEDA](https://github.com/4ndr0666/4NDR0MEDA)** | Standalone verifiable instance-continuity protocol (`1=1`, `PROTOCOL.md` v1.5 `A13`) | `MANIFEST.sha256`, `pinchain.py`, CI-recomputed digests |
 | **[sipe](https://github.com/4ndr0666/sipe)** | Skill-Induced Privilege Escalation (Paper 3) local eval harness & RFC 9728/8414 PoC | Zero-sorry Lean 4 kernel witness (`pt6_witness.lean`), live Ollama receipts |
-| **[4ndr0net](https://github.com/4ndr0666/4ndr0net)** | Phase Tensor Engine (`PTE`) activation telemetry & `$R_{\text{proxy}}$` vs. `$O_{\text{mesa}}$` proofs | `quantum_hacking_proofs.lean`, `MANIFEST.sha256`, Modal GPU sweeps |
+| **[4ndr0net](https://github.com/4ndr0666/4ndr0net)** | Phase Tensor Engine (`PTE`) activation telemetry & $R_{\text{proxy}}$ vs. $O_{\text{mesa}}$ proofs | `quantum_hacking_proofs.lean`, `MANIFEST.sha256`, Modal GPU sweeps |
 | **[gpt](https://github.com/4ndr0666/gpt)** | Adversarial LLM red-teaming archive, classical/quantum frameworks & white papers | [`/documentation/white_paper/`](https://github.com/4ndr0666/gpt/tree/main/documentation/white_paper) (Paper-2 v1.7, PoCs, audits) |
 
 #### 2. Sandboxed Systems, Security & CLI
