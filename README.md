@@ -42,9 +42,10 @@
 
 ### Recent Activity
 
-- ≽ [4ndr0666/userscripts](https://github.com/4ndr0666/userscripts) - `1 day ago`
-- ≽ [4ndr0666/scr](https://github.com/4ndr0666/scr) - `1 day ago`
-- ≽ [4ndr0666/gpt](https://github.com/4ndr0666/gpt) - `1 day ago`
+
+- ≽ [4ndr0666/4NDR0MEDA](https://github.com/4ndr0666/4NDR0MEDA) - `today`
+- ≽ [4ndr0666/4ndr0net](https://github.com/4ndr0666/4ndr0net) - `today`
+- ≽ [4ndr0666/neon_working_memory](https://github.com/4ndr0666/neon_working_memory) - `today`
 
 <div align="center">
 
