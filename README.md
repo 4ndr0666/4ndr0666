@@ -36,8 +36,11 @@ Independent researcher working at the intersection of **adversarial red-teaming*
 
 ### Recent Contributions
 
+
 - ≽ [4ndr0666/4NDR0MEDA](https://github.com/4ndr0666/4NDR0MEDA) - `today`
+- ≽ [4ndr0666/scr](https://github.com/4ndr0666/scr) - `today`
 - ≽ [4ndr0666/4ndr0net](https://github.com/4ndr0666/4ndr0net) - `today`
+- ≽ [4ndr0666/gpt](https://github.com/4ndr0666/gpt) - `today`
 - ≽ [4ndr0666/neon_working_memory](https://github.com/4ndr0666/neon_working_memory) - `today`
 
 </td>
