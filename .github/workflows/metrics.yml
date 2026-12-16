@@ -25,7 +25,7 @@ jobs:
           ref: ${{ github.ref_name }}
 
       - name: Render GitHub metrics SVG
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # latest
         with:
           token: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
           user: 4ndr0666
